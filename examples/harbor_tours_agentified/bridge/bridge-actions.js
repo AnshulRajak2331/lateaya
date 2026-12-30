@@ -29,8 +29,8 @@ class BridgeActions {
    * would share them with every site on the web.
    */
   static CALLERS = [
-    "http://127.0.0.1:8080",
-    "http://[::1]:8083",
+    "https://anshulrajak2331.github.io",
+    "https://lateaya-pizza.netlify.app",
   ];
 
   /**

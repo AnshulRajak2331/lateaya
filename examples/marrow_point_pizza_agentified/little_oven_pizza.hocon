@@ -41,8 +41,8 @@
     # These URLs work only on this machine. Before hosting, put each partner's https
     # network URL here and in "tools", and its origin in allowed_peers.
     "link_labels": {
-        "http://127.0.0.1:8080/tidewhistle_guesthouse": "Tidewhistle Guesthouse",
-        "http://localhost:8081/marrow_point_harbor_tours": "Marrow Point Harbor Tours"
+        "https://anshulrajak2331.github.io/lateaya/examples/guesthouse_agentified/tidewhistle_guesthouse": "Tidewhistle Guesthouse",
+        "https://lateaya-tours.netlify.app/marrow_point_harbor_tours": "Marrow Point Harbor Tours"
     },
 
     "commondefs": {
@@ -122,8 +122,8 @@ How to work:
                 "website_set_cart_quantities",
                 "website_place_demo_order",
                 "website_place_order",
-                "http://127.0.0.1:8080/tidewhistle_guesthouse",
-                "http://localhost:8081/marrow_point_harbor_tours"
+                "https://anshulrajak2331.github.io/lateaya/examples/guesthouse_agentified/tidewhistle_guesthouse",
+                "https://lateaya-tours.netlify.app/marrow_point_harbor_tours"
             ]
         }
     ]

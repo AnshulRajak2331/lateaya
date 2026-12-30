@@ -25,8 +25,8 @@
     "byok_router": "https://api.otari.ai/api/v1"
   },
   "allowed_peers": [
-    "http://127.0.0.1:8080",
-    "http://localhost:8081"
+    "https://anshulrajak2331.github.io",
+    "https://lateaya-tours.netlify.app"
   ],
   "peer_policy": {
     "mode": "closed",

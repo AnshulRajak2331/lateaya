@@ -41,8 +41,8 @@
     # These URLs work only on this machine. Before hosting, put each partner's https
     # network URL here and in "tools", and its origin in allowed_peers.
     "link_labels": {
-        "http://127.0.0.1:8080/tidewhistle_guesthouse": "Tidewhistle Guesthouse",
-        "http://[::1]:8083/little_oven_pizza": "Little Oven Pizza"
+        "https://anshulrajak2331.github.io/lateaya/examples/guesthouse_agentified/tidewhistle_guesthouse": "Tidewhistle Guesthouse",
+        "https://lateaya-pizza.netlify.app/little_oven_pizza": "Little Oven Pizza"
     },
 
     "commondefs": {
@@ -145,8 +145,8 @@ How to work:
                 "website_cancel_tour_booking",
                 "tours_basket",
                 "tours_reservations",
-                "http://127.0.0.1:8080/tidewhistle_guesthouse",
-                "http://[::1]:8083/little_oven_pizza"
+                "https://anshulrajak2331.github.io/lateaya/examples/guesthouse_agentified/tidewhistle_guesthouse",
+                "https://lateaya-pizza.netlify.app/little_oven_pizza"
             ]
         },
         {

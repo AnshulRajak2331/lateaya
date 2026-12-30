@@ -19,7 +19,7 @@ export class OrderWindow {
    * The site allowed to order through this window: the guesthouse, as an exact origin.
    */
   static CALLERS = [
-    "http://127.0.0.1:8080",
+    "https://anshulrajak2331.github.io",
   ];
 
   /**

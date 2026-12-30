@@ -40,8 +40,8 @@
     # keyed by the exact URL in the calling agent's "tools". Delete this block if the
     # site calls no partner sites. See references/linking.md.
     "link_labels": {
-        "http://localhost:8081/marrow_point_harbor_tours": "Marrow Point Harbor Tours",
-        "http://[::1]:8083/little_oven_pizza": "Little Oven Pizza"
+        "https://lateaya-tours.netlify.app/marrow_point_harbor_tours": "Marrow Point Harbor Tours",
+        "https://lateaya-pizza.netlify.app/little_oven_pizza": "Little Oven Pizza"
     },
 
     "commondefs": {
@@ -150,8 +150,8 @@ How to work:
                 "website_fill_booking_form",
                 "website_look_up_booking",
                 "tidewhistle_bookings",
-                "http://localhost:8081/marrow_point_harbor_tours",
-                "http://[::1]:8083/little_oven_pizza"
+                "https://lateaya-tours.netlify.app/marrow_point_harbor_tours",
+                "https://lateaya-pizza.netlify.app/little_oven_pizza"
             ]
         },
         {
